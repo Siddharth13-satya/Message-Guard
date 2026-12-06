@@ -14,6 +14,8 @@ Message Guard is a Python-based message detection system designed to identify su
 - Tkinter (GUI)
 - Regular Expressions
 
+## Team List
+
 ## Project Files
 - `main.py` – Main application entry point.
 - `detector.py` – Message detection logic.
